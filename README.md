@@ -3,6 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Hosted MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-e9cf8f)](https://api.simuverse.ai/mcp)
 [![Docs](https://img.shields.io/badge/docs-simuverse.ai%2Fmcp-0a090d)](https://simuverse.ai/mcp/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp/badges/score.svg)](https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp)
+
+<a href="https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp/badge" alt="Simuverse MCP server" />
+</a>
 
 **Interview red-flag audits, N=963 STAR answer scoring, live public ATS job imports, and salary counter-offer diagnostics for Claude, Cursor, Windsurf, and AI agents.**
 
@@ -54,6 +59,10 @@ claude mcp add --transport http simuverse https://api.simuverse.ai/mcp
 1. Find an open role using your job-search MCP (`freehire-mcp` or `simuverse.search_live_jobs`).
 2. Ask Claude/Cursor: *"Compare my resume against this JD using `simuverse` and rewrite my weakest story."*
 3. Click the returned link to stress-test your answers out loud in a real-time 3-minute AI voice mock interview (free, no sign-up) or unlock the full Battle Pack.
+
+## Try Online on Glama
+
+Browse tools, check quality scores, or test `simuverse-mcp` online without installing using [Glama MCP Server Listing](https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Privacy & License
 
