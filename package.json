@@ -1,0 +1,43 @@
+{
+  "name": "simuverse-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AI mock interview preparation, Resume-vs-JD red-flag audits, N=963 STAR answer scoring, and salary counter-offer diagnostics (Claude, Cursor, ChatGPT).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "simuverse-mcp": "./bin/simuverse-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/simuverse-mcp.mjs",
+    "test": "node --test ./test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "interview-prep",
+    "mock-interview",
+    "salary-negotiation",
+    "star-method",
+    "career",
+    "job-search",
+    "simuverse"
+  ],
+  "homepage": "https://simuverse.ai/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/METAG-AI/simuverse-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/METAG-AI/simuverse-mcp/issues"
+  }
+}
