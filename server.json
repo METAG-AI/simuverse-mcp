@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.simuverse/simuverse-mcp",
-  "description": "Interview red-flag audits, N=963 STAR answer scoring, live ATS job imports, and salary counter-offer diagnostics for AI agents.",
+  "description": "Arm a screen-share-proof Mac-to-iPhone Silent Desk Mode teleprompter (/drop/), run N=963 STAR answer scoring, live ATS job imports, Resume-vs-JD red-flag audits, and salary counter-offer diagnostics for AI agents.",
   "repository": {
     "url": "https://github.com/METAG-AI/simuverse-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -17,7 +17,7 @@
     {
       "registryType": "npm",
       "identifier": "simuverse-mcp",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }

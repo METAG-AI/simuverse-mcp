@@ -41,9 +41,10 @@ test('stdio MCP server handles initialize, tools/list, and offline audit_star_an
 
   assert.equal(lines.length, 3);
   assert.equal(lines[0].result.serverInfo.name, 'simuverse-mcp');
+  assert.equal(lines[0].result.serverInfo.version, '1.1.0');
   assert.deepEqual(
     lines[1].result.tools.map((t) => t.name),
-    ['audit_star_answer', 'audit_resume_vs_jd', 'audit_job_offer', 'search_live_jobs']
+    ['arm_live_call_desk', 'audit_star_answer', 'audit_resume_vs_jd', 'audit_job_offer', 'search_live_jobs']
   );
   assert.equal(lines[2].result.isError, false);
   assert.equal(lines[2].result.structuredContent.passed, false);

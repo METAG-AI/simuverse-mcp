@@ -9,9 +9,9 @@
   <img width="380" height="200" src="https://glama.ai/mcp/servers/METAG-AI/simuverse-mcp/badge" alt="Simuverse MCP server" />
 </a>
 
-**Interview red-flag audits, N=963 STAR answer scoring, live public ATS job imports, and salary counter-offer diagnostics for Claude, Cursor, Windsurf, and AI agents.**
+**Arm a screen-share-proof Mac→iPhone Silent Desk Mode teleprompter ([simuverse.ai/drop/](https://simuverse.ai/drop/)), run N=963 STAR answer scoring, live public ATS job imports, Resume-vs-JD red-flag audits, and salary counter-offer diagnostics for Claude, Cursor, Windsurf, and AI agents.**
 
-Zero API key required for free diagnostics. Runs `audit_star_answer` 100% locally offline and connects to Simuverse's hosted MCP server (`https://api.simuverse.ai/mcp`) for full Resume-vs-JD and Offer audits.
+Zero API key required. Runs `audit_star_answer` 100% locally offline and connects to Simuverse's hosted Streamable HTTP MCP server (`https://api.simuverse.ai/mcp`, discovery card at [`/.well-known/mcp/server-card.json`](https://simuverse.ai/.well-known/mcp/server-card.json)) for instant Desk Mode QR arming, Resume-vs-JD audits, and Offer counter diagnostics.
 
 ## Quick Setup
 
@@ -45,14 +45,15 @@ claude mcp add --transport http simuverse https://api.simuverse.ai/mcp
 }
 ```
 
-## Tools Exposed
+## Tools Exposed (v1.1.0 — 5 Tools)
 
 | Tool | Runs | What it does |
 |---|---|---|
+| `arm_live_call_desk` | Hosted Desk Mode | Turns any raw offer letter, recruiter email, JD, rent hike, or investor note into an armed Live Desk Mode dossier and returns a 24h private `https://simuverse.ai/drop/?code=...` QR link for a separate physical iPhone OLED teleprompter beside Zoom/Meet (AirPods-safe, 1st full 60-min call free). |
 | `audit_star_answer` | Offline local (<1ms) | Scores spoken STAR pacing (140 WPM), `"I"` vs `"We"` ownership ratio, numeric proof count, and hedging softeners against Simuverse's [CC BY 4.0 N=963 benchmark](https://simuverse.ai/research/ai-mock-interview-benchmark-2026/). |
 | `search_live_jobs` | Hosted ATS / URL | Searches live open postings on official public ATS boards (Stripe, OpenAI, Anthropic, Databricks, Figma, Airbnb, Linear, Notion, etc.) or imports any public HTTPS job posting URL. |
-| `audit_resume_vs_jd` | Hosted free audit | Exposes the #1 red-flag gap between your resume and target JD, Hiring Manager Raj's skeptical follow-up question, a rewritten STAR script, and a link to rehearse live by voice. |
-| `audit_job_offer` | Hosted free audit | Estimates negotiation upside, flags Red Flag #1 capping compensation, writes a calm verbatim opening counter line, and links to a live voice negotiation with VP David. |
+| `audit_resume_vs_jd` | Hosted free audit | Exposes the #1 red-flag gap between your resume and target JD, Hiring Manager Raj's skeptical follow-up question, a rewritten STAR script, and a link to rehearse live by voice or arm Desk Mode. |
+| `audit_job_offer` | Hosted free audit | Estimates negotiation upside, flags Red Flag #1 capping compensation, writes a calm verbatim opening counter line, and links to a live voice negotiation with VP David or [free local Offer Red-Flag Checker](https://simuverse.ai/tools/offer-red-flag-checker/). |
 
 ## Pairs Cleanly with Job-Search MCP Servers (e.g. `freehire-mcp`)
 

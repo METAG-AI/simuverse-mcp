@@ -1,7 +1,7 @@
 {
   "name": "simuverse-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for AI mock interview preparation, Resume-vs-JD red-flag audits, N=963 STAR answer scoring, and salary counter-offer diagnostics (Claude, Cursor, ChatGPT).",
+  "version": "1.1.0",
+  "description": "MCP server for Silent Desk Mode live-call teleprompter handoff (/drop/), AI mock interview preparation, Resume-vs-JD red-flag audits, N=963 STAR scoring, and salary counter-offer diagnostics (Claude, Cursor, ChatGPT).",
   "license": "MIT",
   "type": "module",
   "bin": {

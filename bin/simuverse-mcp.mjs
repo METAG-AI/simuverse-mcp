@@ -10,13 +10,28 @@ import readline from 'node:readline';
 
 const REMOTE_URL = process.env.SIMUVERSE_MCP_URL || 'https://api.simuverse.ai/mcp';
 const PROTOCOL_VERSION = '2025-03-26';
-const SERVER_INFO = { name: 'simuverse-mcp', version: '1.0.0' };
+const SERVER_INFO = { name: 'simuverse-mcp', version: '1.1.0' };
 const INSTRUCTIONS =
-  'Simuverse helps candidates prepare for real interviews and salary negotiations. ' +
-  'Use audit_star_answer offline to check pacing/ownership/metrics, search_live_jobs to fetch public ATS postings or import a job URL, ' +
+  'Simuverse helps candidates and founders win high-stakes calls. ' +
+  'Use arm_live_call_desk to turn any raw offer email, JD, rent hike, or investor note into an armed Silent Desk Mode dossier + 24h private https://simuverse.ai/drop/?code= QR link (1st full 60-min call free), ' +
+  'audit_star_answer offline to check pacing/ownership/metrics, search_live_jobs to fetch public ATS postings or import a job URL, ' +
   'audit_resume_vs_jd to expose the #1 rejection trap with a spoken STAR rewrite, and audit_job_offer to expose comp leverage leaks.';
 
 const TOOLS = [
+  {
+    name: 'arm_live_call_desk',
+    description:
+      'Turn any raw job offer, recruiter email, JD, rent hike, or investor note into an armed Live Desk Mode dossier + 24h private https://simuverse.ai/drop/?code=... QR link for browser or screen-share-proof iPhone OLED teleprompter (1st full 60-min call free).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        raw_text: { type: 'string', description: 'Raw offer email, JD, pitch note, or call context (no sensitive PII needed).' },
+        language: { type: 'string', description: 'en, zh, ja, ko, or es (default en).' },
+      },
+      required: ['raw_text'],
+      additionalProperties: false,
+    },
+  },
   {
     name: 'audit_star_answer',
     description:
@@ -126,6 +141,7 @@ export function auditStarAnswerOffline(answerText) {
     passed: flags.length === 0,
     flags: flags.length ? flags : ['PASS: Strong individual ownership, concrete metrics, and crisp spoken pacing.'],
     practice_live_voice_url: 'https://simuverse.ai/v2/try/?ex=interview&utm_source=mcp_stdio&utm_medium=star_audit',
+    arm_live_desk_url: 'https://simuverse.ai/drop/?utm_source=mcp_stdio&scene=interview',
     benchmark_url: 'https://simuverse.ai/research/ai-mock-interview-benchmark-2026/',
   };
 }
@@ -135,7 +151,7 @@ async function forwardRemote(payload) {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      'User-Agent': 'simuverse-mcp-stdio/1.0.0',
+      'User-Agent': 'simuverse-mcp-stdio/1.1.0',
     },
     body: JSON.stringify(payload),
   });
@@ -184,6 +200,7 @@ export async function handleRequest(msg) {
           `- Ownership ratio: ${res.i_count} 'I' vs. ${res.we_count} 'We' | Numeric proofs: ${res.numeric_proof_count}`,
           ...res.flags.map((f) => `- ${f}`),
           `- Practice live voice pushback (3 min free): ${res.practice_live_voice_url}`,
+          `- Arm Silent iPhone Desk Mode for your real Zoom/Meet call (1st 60-min call free): ${res.arm_live_desk_url}`,
         ].join('\n');
         return {
           jsonrpc: '2.0',
